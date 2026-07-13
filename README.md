@@ -169,6 +169,25 @@ Example:
   --output workspace/artifacts/revenue-by-region.png
 ```
 
+### `scripts/reset_workspace.py`
+
+Use this when you want to archive the current `workspace/` contents and start fresh.
+
+Examples:
+
+```bash
+.venv/bin/python scripts/reset_workspace.py --dry-run
+.venv/bin/python scripts/reset_workspace.py
+.venv/bin/python scripts/reset_workspace.py --archive-name education-analysis-backup.zip
+```
+
+What it does:
+
+- creates a zip archive inside `workspace/`
+- includes the current contents of `workspace/` except the new zip being written
+- removes the archived files and folders
+- recreates `workspace/input/`, `workspace/notes/`, `workspace/sql/`, and `workspace/artifacts/` with `.gitkeep`
+
 ## Expected Outputs
 
 During analysis, the agent should leave durable artifacts behind in the repo:
