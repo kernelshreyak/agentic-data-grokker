@@ -1,0 +1,25 @@
+[build-system]
+requires = ["setuptools>=75", "wheel"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "agentic-data-grokker"
+version = "0.1.0"
+description = "Codex/Claude Code-native local data analysis workspace"
+readme = "README.md"
+requires-python = ">=3.11"
+dependencies = [
+    "duckdb>=1.1.3",
+    "matplotlib>=3.9.0",
+    "openpyxl>=3.1.5",
+    "pandas>=2.2.3",
+    "Pillow>=10.4.0",
+    "pypdf>=5.1.0",
+    "python-docx>=1.1.2",
+    "python-pptx>=1.0.2",
+    "pyyaml>=6.0.2",
+    "tabulate>=0.9.0",
+]
+
+[tool.setuptools]
+py-modules = []
